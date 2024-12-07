@@ -12,7 +12,6 @@ Abaixo, apresentamos a estrutura do projeto, organizada por diretórios e arquiv
 - [libs](#libs)
 - [qgis](#qgis)
 - [screens](#screens)
-- [scripts](#scripts)
 - [settings](#settings)
 - [shapefiles](#shapefiles)
 - [styles](#styles)
@@ -32,7 +31,6 @@ O projeto segue uma estrutura modular, separando a lógica em diretórios espec�
 - **libs/**: Bibliotecas externas ou internas customizadas.
 - **qgis/**: Scripts para integração direta com QGIS (layouts, canvas, etc.).
 - **screens/**: Telas e interfaces gráficas (.ui files e controladores).
-- **scripts/**: Scripts utilitários ou tarefas pontuais.
 - **settings/**: Configurações, camadas, janelas de configuração e manipulação de JSON.
 - **shapefiles/**: Armazenamento de dados geoespaciais em formato Shapefile.
 - **styles/**: Estilos para camadas, layouts e elementos visuais.
@@ -86,12 +84,6 @@ Bibliotecas externas ou internas.
 ## screens
 
 Contém .ui files (Qt Designer) e classes Python para janelas específicas da aplicação.
-
----
-
-## scripts
-
-Scripts utilitários, conversões, pré-processamento ou automações pontuais.
 
 ---
 
