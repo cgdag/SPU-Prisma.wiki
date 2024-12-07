@@ -11,8 +11,6 @@ Abaixo, apresentamos a estrutura do projeto, organizada por diretórios e arquiv
 - [controllers](#controllers)
 - [databases](#databases)
 - [docs](#docs)
-- [help](#help)
-- [i18n](#i18n)
 - [libs](#libs)
 - [qgis](#qgis)
 - [screens](#screens)
@@ -20,7 +18,6 @@ Abaixo, apresentamos a estrutura do projeto, organizada por diretórios e arquiv
 - [settings](#settings)
 - [shapefiles](#shapefiles)
 - [styles](#styles)
-- [test](#test)
 - [utils](#utils)
 - [Arquivos Raiz do Projeto](#arquivos-raiz-do-projeto)
 
@@ -71,18 +68,6 @@ O projeto segue uma estrutura modular, separando a lógica em diretórios espec�
 ## docs
 
 Diretório possivelmente usado para documentação adicional do projeto (manuais, guias).
-
----
-
-## help
-
-Arquivos de ajuda, tutoriais ou documentação auxiliar para o usuário final.
-
----
-
-## i18n
-
-Arquivos de internacionalização (traduções) para suporte a múltiplos idiomas.
 
 ---
 
@@ -147,12 +132,6 @@ Estilos de camadas e simbologia (arquivos .qml, .sld ou similares).
 
 ---
 
-## test
-
-Testes automatizados (unitários ou de integração) do sistema.
-
----
-
 ## utils
 
 - **__init__.py**: Pacote Python.
@@ -173,14 +152,3 @@ Testes automatizados (unitários ou de integração) do sistema.
 - **Makefile**: Automatiza tarefas (compilação, testes, documentação).
 - **compile.bat**: Script em batch (Windows) para compilar ou configurar o ambiente.
 - **.gitignore**: Arquivos e diretórios ignorados pelo Git.
-
----
-
-## Como Contribuir
-
-- **Documentação**: Adicione docstrings nas classes e funções para melhor geração de documentação.
-- **Testes**: Utilize o diretório `test` para criar testes e garantir qualidade do código.
-- **Estilos e Camadas**: Mantenha configurações de camadas e estilos organizadas em `settings` e `styles`.
-- **Internacionalização**: Mantenha os arquivos de tradução atualizados no `i18n`.
-
-Este é um ponto de partida para a documentação do projeto. Ajuste as descrições conforme aprender mais sobre o funcionamento interno de cada arquivo e classe.
