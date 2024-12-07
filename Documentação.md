@@ -31,8 +31,6 @@ O projeto segue uma estrutura modular, separando a lógica em diretórios espec�
 - **controllers/**: Controladores que gerenciam a lógica de operações e interface com o usuário.
 - **databases/**: Módulos de conexão e manipulação de dados armazenados em bancos.
 - **docs/**: Documentação adicional.
-- **help/**: Arquivos de ajuda ao usuário.
-- **i18n/**: Internacionalização (traduções).
 - **libs/**: Bibliotecas externas ou internas customizadas.
 - **qgis/**: Scripts para integração direta com QGIS (layouts, canvas, etc.).
 - **screens/**: Telas e interfaces gráficas (.ui files e controladores).
@@ -40,7 +38,6 @@ O projeto segue uma estrutura modular, separando a lógica em diretórios espec�
 - **settings/**: Configurações, camadas, janelas de configuração e manipulação de JSON.
 - **shapefiles/**: Armazenamento de dados geoespaciais em formato Shapefile.
 - **styles/**: Estilos para camadas, layouts e elementos visuais.
-- **test/**: Testes unitários ou de integração.
 - **utils/**: Ferramentas utilitárias, funções de apoio, pré-configurações.
 
 ---
