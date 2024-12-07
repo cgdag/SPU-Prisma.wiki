@@ -4,7 +4,7 @@ Este projeto tem como objetivo auxiliar em tarefas relacionadas a geoprocessamen
 
 Abaixo, apresentamos a estrutura do projeto, organizada por diretórios e arquivos, com uma breve descrição da função de cada um. Ajuste conforme necessário após revisar o código-fonte.
 
-## Sumário
+## Principais diretórios/arquivos do projeto
 
 - [Estrutura Geral](#estrutura-geral)
 - [analysis](#analysis)
