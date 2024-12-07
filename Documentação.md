@@ -64,7 +64,7 @@ O projeto segue uma estrutura modular, separando a lógica em diretórios espec�
 
 ## docs
 
-Diretório possivelmente usado para documentação adicional do projeto (manuais, guias).
+Diretório usado para documentação adicional do projeto (manuais, guias).
 
 ---
 
@@ -87,7 +87,7 @@ Bibliotecas externas ou internas.
 
 ## screens
 
-Provavelmente contém .ui files (Qt Designer) e classes Python para janelas específicas da aplicação.
+Contém .ui files (Qt Designer) e classes Python para janelas específicas da aplicação.
 
 ---
 
@@ -140,12 +140,3 @@ Estilos de camadas e simbologia (arquivos .qml, .sld ou similares).
 - **wfs_2_qgs_layer.py**: Converte camadas WFS para camadas QGIS, possibilitando uso offline.
 
 ---
-
-## Arquivos Raiz do Projeto
-
-- **environment.py**: Configurações de ambiente (variáveis, paths).
-- **icon.png**: Ícone do aplicativo.
-- **LICENSE**: Licença do projeto.
-- **Makefile**: Automatiza tarefas (compilação, testes, documentação).
-- **compile.bat**: Script em batch (Windows) para compilar ou configurar o ambiente.
-- **.gitignore**: Arquivos e diretórios ignorados pelo Git.
