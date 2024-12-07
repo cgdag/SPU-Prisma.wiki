@@ -1,5 +1,3 @@
-# Documentação do Projeto PRISMA
-
 Este projeto tem como objetivo auxiliar em tarefas relacionadas a geoprocessamento, análise de dados geoespaciais, geração de layouts, manipulação de camadas, entre outras funcionalidades no ambiente QGIS.
 
 Abaixo, apresentamos a estrutura do projeto, organizada por diretórios e arquivos, com uma breve descrição da função de cada um. Ajuste conforme necessário após revisar o código-fonte.
